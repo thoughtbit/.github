@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-titanium.jpg" width="100%" alt="ThoughtBit · Web Tools &amp; Developer Notes">
+  <img src="assets/banner-titanium-slogan.jpg" width="100%" alt="ThoughtBit — From thought to tool, one bit at a time.">
 </p>
 
 # ThoughtBit
